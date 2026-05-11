@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turismo en El Salvador</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(to right, #0066cc, #0099cc);
+      color: white;
+      padding: 20px;
+    }
+
+    .contenedor-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    /* HERO */
+    .hero {
+      background-image: url('https://elsalvador.travel/system/wp-content/uploads/2024/08/sunsetpark-04.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-texto {
+      background: rgba(0,0,0,0.5);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    /* INFORMACIÓN */
+    .info {
+      display: flex;
+      gap: 20px;
+      padding: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .caja {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 300px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    /* GALERÍA GRID */
+    .galeria {
+      padding: 40px;
+    }
+
+    .galeria h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 36px;
+      color: #0066cc;
+    }
+
+    .grid-galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .tarjeta {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    }
+
+    .tarjeta img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .contenido {
+      padding: 15px;
+    }
+
+    .contenido h3 {
+      margin-bottom: 10px;
+      color: #0099cc;
+    }
+
+    /* BOTÓN INTERACTIVO */
+    .seccion-boton {
+      text-align: center;
+      padding: 40px;
+    }
+
+    button {
+      background: #0066cc;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #004c99;
+    }
+
+    #mensaje {
+      margin-top: 20px;
+      font-size: 22px;
+      color: #006600;
+      font-weight: bold;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      nav ul {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="contenedor-nav">
+      <div class="logo">El Salvador Turístico</div>
+
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#destinos">Destinos</a></li>
+          <li><a href="#info">Información</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-texto">
+      <h1>Descubre El Salvador</h1>
+      <p>Playas, volcanes, lagos y cultura en un solo país.</p>
+    </div>
+  </section>
+
+  <!-- INFORMACIÓN -->
+  <section class="info" id="info">
+    <div class="caja">
+      <h2>Turismo de Playa</h2>
+      <p>
+        El Salvador cuenta con hermosas playas ideales para surf,
+        descanso y turismo internacional.
+      </p>
+    </div>
+
+    <div class="caja">
+      <h2>Volcanes y Naturaleza</h2>
+      <p>
+        Explora volcanes, parques naturales y lagos con paisajes únicos.
+      </p>
+    </div>
+
+    <div class="caja">
+      <h2>Gastronomía</h2>
+      <p>
+        Disfruta de las famosas pupusas y de la comida típica salvadoreña.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="galeria" id="destinos">
+    <h2>Destinos Destacados</h2>
+
+    <div class="grid-galeria">
+
+      <div class="tarjeta">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/26/33/4a/82/caption.jpg?w=1000&h=-1&s=1" alt="Lago de Coatepeque">
+        <div class="contenido">
+          <h3>Lago de Coatepeque</h3>
+          <p>Uno de los lagos más hermosos de Centroamérica.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/7d/7e/10/el-tunco.jpg?w=1000&h=-1&s=1" alt="El Tunco">
+        <div class="contenido">
+          <h3>Playa El Tunco</h3>
+          <p>Destino favorito para surfistas nacionales y extranjeros.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://everythingelsalvador.com/wp-content/uploads/2023/02/Ruta-de-las-Flores-El-Salvador-1200x800.webp" alt="Ruta de las Flores">
+        <div class="contenido">
+          <h3>Ruta de las Flores</h3>
+          <p>Pueblos turísticos llenos de cultura y gastronomía.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/16/75/47/42.jpg" alt="Volcán de Santa Ana">
+        <div class="contenido">
+          <h3>Volcán de Santa Ana</h3>
+          <p>Una experiencia única para amantes del senderismo.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOTÓN INTERACTIVO -->
+  <section class="seccion-boton">
+    <button onclick="mostrarMensaje()">
+      Mostrar consejo turístico
+    </button>
+
+    <p id="mensaje"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto">
+    <p>© 2026 Turismo El Salvador | By Francisco Canales</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function mostrarMensaje() {
+      const mensajes = [
+        'Recuerda llevar ropa cómoda para explorar volcanes.',
+        'Visita las playas temprano para disfrutar el atardecer.',
+        'Prueba las pupusas tradicionales salvadoreñas.',
+        'Lleva tu cámara para capturar paisajes increíbles.'
+      ];
+
+      const aleatorio = Math.floor(Math.random() * mensajes.length);
+
+      document.getElementById('mensaje').textContent = mensajes[aleatorio];
+    }
+  </script>
+
+</body>
+</html>
